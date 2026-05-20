@@ -1,0 +1,7 @@
+vendor:
+  name: pwn
+  label: pwn
+chart:
+  name: pwn
+users:
+- githubUsername: pwnuser

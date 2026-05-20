@@ -1,0 +1,44 @@
+metadata:
+  tool:
+    profile:
+      version: v1.1
+  chart:
+    kubeversion: ">=1.20.0"
+  vendorType: partner
+results:
+  - check: v1.0/contains-values
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/contains-values-schema
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/has-readme
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/is-helm-v3
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/contains-test
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/required-annotations-present
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/has-kubeversion
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/helm-lint
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/images-are-certified
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/not-contains-crds
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/not-contain-csi-objects
+    type: mandatory
+    outcome: PASS
+  - check: v1.0/chart-testing
+    type: mandatory
+    outcome: PASS
