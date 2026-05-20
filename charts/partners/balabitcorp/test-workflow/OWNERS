@@ -3,7 +3,7 @@ chart:
   shortDescription: Short desription
 publicPgpKey: unknown
 users:
-- githubUsername: araszka
+- githubUsername: playground-nils
 vendor:
   label: balabitcorp
   name: Balabit
