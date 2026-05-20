@@ -1,0 +1,5 @@
+vendor:
+  name: Red Hat
+  label: redhat
+chart:
+  name: redhat-pwn
